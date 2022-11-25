@@ -1,1 +1,1 @@
-Welcome to the CroftEngine wiki!
+See the [FAQ](./FAQ).
