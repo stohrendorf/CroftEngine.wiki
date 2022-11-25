@@ -10,7 +10,7 @@
 
 ## Crash after seeing some text/graphics
 * If you're using Intel graphics... Intel won't work. Don't argue, don't try, it just doesn't work. You need a dedicated graphics card. Use Windows or nVidia Control Panel to manually configure it to use the dedicated graphics card.
-* Windows Update tends to install broken AMD drivers. Go to [https://www.amd.com/support](https://www.amd.com/support) and manually install a driver from there. **The PRO drivers are known to not work.**
+* Windows Update tends to install broken AMD drivers. Go to [https://www.amd.com/support](https://www.amd.com/support) and manually install a driver from there. **The PRO drivers are known to not work, and the "Optional" driver versions also make troubles sometimes.**
 
 # Other issues
 ## Freeze in menu
