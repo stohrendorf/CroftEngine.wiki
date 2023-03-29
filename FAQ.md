@@ -1,3 +1,9 @@
+# Game data importing
+* If you downloaded a ZIP file (everything except the main game), you don't need to extract it.
+* Select the game you want to run, and then select "Import Data" on the bottom right, and follow the instructions. Links for purchasing the game or downloading the necessary data will be on the right side.
+* For Sabatu's Tomb Raider, download the latest version from the link on the right side.
+* CroftEngine will download a complete PS1-like soundtrack for the main game. If your firewall asks you whether to allow internet access, choose "yes". Except for the optional coop mode, this will be the only time where this engine accesses the internet, so feel free to block it afterwards. This will only be necessary once, except when you delete your whole data folder.
+
 # Crashes
 ## General Guidelines
 In the launcher, go to the "Configuration" tab, select "Show Data Location", and grab all log files, as well as the most recent crash dump in the "crashdumps" folder.
@@ -21,11 +27,5 @@ Usually an AMD driver issue. Go to [https://www.amd.com/support](https://www.amd
 ## HD texture packs not loading
 Make sure the texture pack isn't within a Windows-protected folder. This is usually your Desktop or the Program Files folders. Put your texture packs into your Documents or Downloads.
 
-# CroftEngine still selects the wrong graphics card after doing everything
+## CroftEngine still selects the wrong graphics card after doing everything
 Follow [this guide from gearupwindows.com](https://gearupwindows.com/how-to-assign-a-gpu-to-an-application-on-windows-11/) to choose a specific graphics card for CroftEngine. The guide is aimed for Windows 10 and 11.
-
-# Game data importing
-* If you downloaded a ZIP file (everything except the main game), you don't need to extract it.
-* Select the game you want to run, and then select "Import Data" on the bottom right, and follow the instructions. Links for purchasing the game or downloading the necessary data will be on the right side.
-* For Sabatu's Tomb Raider, download the latest version from the link on the right side.
-* CroftEngine will download a complete PS1-like soundtrack for the main game. If your firewall asks you whether to allow internet access, choose "yes". Except for the optional coop mode, this will be the only time where this engine accesses the internet, so feel free to block it afterwards. This will only be necessary once, except when you delete your whole data folder.
