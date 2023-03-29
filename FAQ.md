@@ -6,11 +6,8 @@ In the launcher, go to the "Configuration" tab, select "Show Data Location", and
 * If you're in City of Khamoon, there's an unfixable issue with the level data around halfway through the level. You need to do a level skip here, unfortunately. The level skip cheat is: One step forward, one stap back (hold walk!), turn 3 times, and do a jumping stand forwards.
 * If you experience crashes anywhere else or any other issue, send a bug report please.
 
-## Main menu works fine, but levels crash
-If you're using the coop version, make sure you have the newest version installed. Link is on the haunted server.
-
 ## Immediate crash after launch, no text/graphics shown
-Make sure you properly imported the data.
+Make sure you properly imported the data. See below.
 
 ## Crash after seeing some text/graphics
 * If you're using Intel graphics... Intel won't work. Don't argue, don't try, it just doesn't work. You need a dedicated graphics card. Use Windows or nVidia Control Panel to manually configure it to use the dedicated graphics card.
