@@ -1,1 +1,1 @@
-See the [FAQ](./FAQ).
+If you want to know how to install, see the [Installation Guide](../Installation-Guide). If you have technical difficulties, See the [Troubleshooting FAQ](../FAQ).
